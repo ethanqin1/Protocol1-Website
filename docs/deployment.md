@@ -47,6 +47,22 @@ Set these environment variables in production:
 
 **Vercel/serverless is fine for the marketing site but not for the portal as-is** — serverless filesystems are ephemeral, so first migrate the database to a managed Postgres and video storage to S3/GCS (see the trade-offs table in `architecture.md`).
 
+## Docker (fastest path to a beta deploy)
+
+A `Dockerfile` is included; any container host with a persistent volume works:
+
+```bash
+docker build -t cr-platform .
+docker run -d -p 3000:3000 \
+  -v cr-data:/app/data \
+  -e SESSION_SECRET=$(openssl rand -hex 32) \
+  cr-platform
+```
+
+Seed the demo accounts once (optional): `docker exec <container> npm run seed`.
+
+> UNVERIFIED — to confirm locally, run: `docker build -t cr-platform .` (Docker was not available on the development machine).
+
 ## Backups
 
 Everything worth backing up is in `data/`:

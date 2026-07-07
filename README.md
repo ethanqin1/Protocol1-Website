@@ -30,6 +30,7 @@ Portal data (SQLite DB, uploaded videos) lives in `data/` and is gitignored; del
 
 ## Documentation
 
+- [`deliverables/`](deliverables/) — research & inspiration deck and the final project presentation (PPTX)
 - [`docs/architecture.md`](docs/architecture.md) — system architecture, data model, security model
 - [`docs/deployment.md`](docs/deployment.md) — deployment instructions and hosting guidance
 - [`docs/maintenance.md`](docs/maintenance.md) — routine maintenance and common operations
