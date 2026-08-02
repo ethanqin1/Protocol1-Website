@@ -7,7 +7,7 @@ import { Logo } from "@/components/logo";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Employee Portal Login",
+  title: "Employeee Login",
   description:
     "Sign in to schedule assessments, upload movement videos, access programs, and track your progress.",
 };
@@ -24,7 +24,7 @@ export default function PortalPage() {
         <div className="rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-8">
           <div className="flex flex-col items-center text-center">
             <Logo />
-            <h1 className="mt-6 text-2xl font-bold">Employee Portal</h1>
+            <h1 className="mt-6 text-2xl font-bold">Employee Login</h1>
             <p className="mt-1 text-sm text-muted-foreground">
               Sign in to access your assessments and progress.
             </p>

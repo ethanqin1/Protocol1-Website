@@ -6,7 +6,7 @@ export const siteConfig = {
   // Primary calls to action used across the marketing site.
   cta: {
     primary: { label: "Request a Demo", href: "/contact" },
-    secondary: { label: "Employee Portal", href: "/portal" },
+    secondary: { label: "Employee Login", href: "/portal" },
   },
 } as const
 
@@ -40,7 +40,7 @@ export const footerNav: { title: string; links: { title: string; href: string }[
   {
     title: "For Employees",
     links: [
-      { title: "Employee Portal", href: "/portal" },
+      { title: "Employee Login", href: "/portal" },
       { title: "Schedule Assessment", href: "/portal" },
       { title: "Track Progress", href: "/portal" },
     ],
