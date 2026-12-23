@@ -18,43 +18,42 @@ export const metadata: Metadata = {
 const values = [
   {
     icon: ShieldCheck,
-    title: "Prevention first",
-    body: "We'd rather stop an injury than manage a claim. Everything starts upstream.",
+    title: "Dr. Bolster",
+    body: "This is Dr. Bolster's description, etc. etc. etc. etc. etc. etc. etc. etc.",
   },
   {
     icon: HeartHandshake,
-    title: "People over paperwork",
-    body: "Employees are partners in their own readiness, not case numbers.",
+    title: "Other",
+    body: "(description)",
   },
   {
     icon: TrendingUp,
-    title: "Measurable outcomes",
-    body: "If we can't show the impact on injuries and cost, it doesn't count.",
+    title: "Other",
+    body: "(description)",
   },
   {
     icon: Compass,
-    title: "Built for the field",
-    body: "Designed around the realities of physical work, not the clinic.",
+    title: "Other",
+    body: "(description)",
   },
 ];
 
 export default function AboutPage() {
   return (
     <>
-      <PageHero
-        eyebrow="About Us"
-        title="Invested in keeping your workforce moving"
-        description="Afferent Influence helps employers reduce injuries and helps employees stay healthy, recover faster, and keep moving."
-      />
 
       {/* Mission */}
-      <Section className="grid items-center gap-12 py-20 sm:py-24 lg:grid-cols-2">
+      <Section className="grid items-center gap-12 py-20 sm:py-12 lg:grid-cols-2">
         <div>
-          <SectionHeading
-            eyebrow="Our mission"
-            title="Make injury prevention the default, not the afterthought"
-            description="We combine movement assessment with personalized prevention so employers can cut injuries and costs — and employees can keep doing the work they're proud of, safely."
-          />
+          <p className="mb-3 text-md font-extrabold uppercase tracking-wide text-[#2B63F5]">
+            Our Mission
+          </p>
+          <h2 className="font-heading text-3xl font-extrabold sm:text-4xl">
+            Make injury prevention the default, not the afterthought
+          </h2>
+          <p className="mt-3 text-muted-foreground">
+            We combine movement assessment with personalized prevention so employers can cut injuries and costs — and employees can keep doing the work they're proud of, safely.
+          </p>
         </div>
         <ImagePlaceholder label="Team / mission photo" className="aspect-[4/3] w-full" />
       </Section>
@@ -62,12 +61,17 @@ export default function AboutPage() {
       {/* Values */}
       <section className="border-y border-border bg-muted/30">
         <Section className="py-20 sm:py-24">
-          <SectionHeading eyebrow="What we believe" title="Our values" />
+          <h3 className="font-heading text-3xl font-extrabold sm:text-4xl">
+            Meet the team
+          </h3>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {values.map(({ icon: Icon, title, body }) => (
               <div key={title} className="rounded-2xl border border-border bg-card p-6 shadow-sm">
-                <div className="grid size-10 place-items-center rounded-lg bg-primary/10 text-primary">
-                  <Icon className="size-5" />
+                <div>
+                  <img
+                    src="/Protocol_One_Logo.png" 
+                    alt="Protocol One Logo" 
+                  />
                 </div>
                 <h3 className="mt-4 text-lg font-semibold">{title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{body}</p>
@@ -79,13 +83,15 @@ export default function AboutPage() {
 
       {/* Team */}
       <Section className="py-20 sm:py-24">
-        <SectionHeading centered eyebrow="Our team" title="The people behind Afferent Influence" />
+        <h4 className="font-heading text-3xl font-extrabold sm:text-4xl">
+            Meet the team
+        </h4>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {Array.from({ length: 4 }).map((_, i) => (
             <div key={i} className="text-center">
               <ImagePlaceholder label="Headshot" className="mx-auto aspect-square w-full rounded-full" />
-              <p className="mt-4 font-semibold">Team Member</p>
-              <p className="text-sm text-muted-foreground">Role / Title</p>
+              <p className="mt-4 font-semibold">Other</p>
+              <p className="text-sm text-muted-foreground">subtitle</p>
             </div>
           ))}
         </div>

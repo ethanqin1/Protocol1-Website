@@ -59,7 +59,48 @@ const steps = [
 export default function Home() {
   return (
     <>
-      {/* Hero */}
+    {/*                 anchor                   gradient to br    top left          br  112554    padding               more padding med+ screens */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#071128]  to-[#0000FF] px-6 py-20 text-white md:px-16 md:py-28">
+        <div className="relative z-10 mx-40 max-w-4xl">
+
+          {/* Bold Headline                                        line spacing  letter spacing            phones use text-, small screens and up use sm:*/}
+          <h1 className="font-heading max-w-2xl text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-6xl">
+            A stronger workforce starts with better movement.
+          </h1>
+
+          {/*Blue divider */}
+          <div className="my-4 h-2.5 w-36 rounded-full bg-[#2B63F5]" />
+          
+          {/*Description*/}
+          <div className="font-sans font-normal text-slate-200 text-lg sm:text-2xl ">
+            <p>Job-specific movement preparation.</p>
+            <p>Individualized clinical support.</p>
+            <p>One connected platform.</p>
+          </div>
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+      <Link
+        href="/explore"
+        className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-base font-semibold text-white shadow-sm transition-colors hover:bg-blue-500"
+      >
+        Explore the Platform
+        <span className="text-lg">→</span>
+      </Link>
+
+      {/* See How It Works Button */}
+      <Link
+        href="/how-it-works"
+        className="inline-flex items-center gap-3 rounded-xl border border-slate-400 bg-transparent px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white/10"
+      >
+        <span className="flex h-7 w-7 items-center justify-center rounded-full border border-white/80 text-xs">
+          ▶
+        </span>
+        See How It Works
+      </Link>
+    </div>
+          
+          </div>
+      </section>
+      {/* Hero
       <section className="border-b border-border bg-muted/30">
         <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-2">
           <div>
@@ -96,15 +137,16 @@ export default function Home() {
             className="aspect-[4/3] w-full lg:aspect-square"
           />
         </div>
-      </section>
+      </section>*/}
 
       {/* Employer value props */}
       <Section className="py-20 sm:py-24">
         <div className="max-w-2xl">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-[var(--accent-orange)]">
+          {/* text-[var(--accent-orange)]*/}
+          <p className="mb-3 text-md font-extrabold uppercase tracking-wide text-[#2B63F5]">
             For employers
           </p>
-          <h2 className="text-3xl font-bold sm:text-4xl">
+          <h2 className="font-heading text-3xl font-extrabold sm:text-4xl">
             Fewer injuries, lower costs, a readier workforce
           </h2>
           <p className="mt-3 text-muted-foreground">

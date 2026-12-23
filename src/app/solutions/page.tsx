@@ -65,11 +65,12 @@ const steps = [
 export default function SolutionsPage() {
   return (
     <>
+      <div className="font-sans">
       <PageHero
-        eyebrow="Solutions"
         title="Reduce injuries and build a ready workforce"
         description="A movement assessment and injury-prevention program designed around the realities of physical work."
       />
+      </div>
 
       {/* Problem → solution intro */}
       <Section className="grid items-center gap-12 py-20 sm:py-24 lg:grid-cols-2">

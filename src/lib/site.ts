@@ -13,9 +13,8 @@ export const siteConfig = {
 // Top-level marketing navigation. Order matters — it drives the header nav.
 export const mainNav: { title: string; href: string }[] = [
   { title: "Solutions", href: "/solutions" },
-  { title: "Industries", href: "/industries" },
-  { title: "Platform", href: "/platform" },
-  { title: "Resources", href: "/resources" },
+  { title: "How It Works", href: "/howitworks" },
+  { title: "Results", href: "/results" },
   { title: "About", href: "/about" },
 ]
 

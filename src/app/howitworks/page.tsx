@@ -54,7 +54,7 @@ const industries = [
   },
 ];
 
-export default function IndustriesPage() {
+export default function HowItWorksPage() {
   return (
     <>
       <PageHero
